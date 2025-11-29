@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Playlist</title>
+  <style>
+    html,body{height:100%;margin:0;background:#000}
+    .player{position:fixed;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+    iframe{width:100%;height:100%;border:0}
+    /* optional: limit to a fixed aspect ratio on large screens */
+    @media(min-width:900px){ iframe{max-width:1280px;max-height:720px} }
+  </style>
+</head>
+<body>
+  <div class="player">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/videoseries?list=PLG_W_4Bmq0XqLqrMTQcPCtnGjQF52TGl_&rel=0&modestbranding=1&controls=1&iv_load_policy=3"
+      title="Locked playlist"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
